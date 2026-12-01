@@ -28,7 +28,7 @@ PT = "118348020"  # App Store provider token for campaign links
 
 PAGE_MODULES = ["hide_photos", "simple_todo", "ai_chat", "crypto_widgets",
                 "calm_alternatives", "todoist_alternatives", "coinstats_alternatives", "photo_vault_alternatives",
-                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
+                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "photo_vault_restore_check", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
 
 from langs import LANGS  # one table of languages: prefix, html lang, dir, date format, UI strings
 
@@ -49,7 +49,7 @@ def about_path(lang):
 # Home page sections: every ranking group must be in one of them (build fails otherwise).
 HOME_SECTIONS = [(sec, sec) for sec in ("photos", "ai", "study", "ai-video", "sleep", "tasks", "crypto", "car")]
 HOME_GROUPS = {
-    "photos": {"hide-photos", "photo-vault-alternatives", "vault-no-data", "calculator-vault-alternatives", "vault-backup", "hide-it-pro-alternatives"},
+    "photos": {"hide-photos", "photo-vault-alternatives", "vault-no-data", "calculator-vault-alternatives", "vault-backup", "hide-it-pro-alternatives", "photo-vault-restore-check"},
     "ai": {"ai-chat", "local-models", "chatgpt-apps", "chatgpt-video", "deepseek-alternatives", "poe-alternatives", "pocketpal-alternatives", "pdf-offline"},
     "ai-video": {"make-video", "free-video", "capcut-alt", "reels-apps", "photo-talk-family", "sora-alt", "text-video", "video-models", "text-video-list", "video-sound", "video-ipad", "trend-video", "image-to-video", "grok-imagine-alternatives", "videogpt-alternatives", "higgsfield-alternatives", "pollo-alternatives"},
     "sleep": {"calm-alternatives", "free-sleep-sounds", "binaural-beats"},
@@ -434,6 +434,12 @@ def write_404():
     (ROOT / "404.html").write_text(html_404, encoding="utf-8")
 
 
+def home_card_type(p):
+    if "body_html" in p:
+        return esc(p["kicker"])
+    return f'{len(p["apps"])} {esc(p.get("count_word", "apps"))}'
+
+
 def main():
     pages = []
     for mod in PAGE_MODULES:
@@ -452,7 +458,16 @@ def main():
         alts = [(q["lang"], page_url(q)) for q in by_group[p["group"]]]
         assert len({l for l, _ in alts}) == len(alts), f"duplicate language in group {p['group']}"
         alts.append(("x-default", page_url(next(q for q in by_group[p["group"]] if q["lang"] == "en"))))
-        write(p["path"], ranking_html(p, alts))
+        if "body_html" in p:
+            article = {
+                "@context": "https://schema.org", "@type": "Article", "headline": p["h1"],
+                "description": p["description"], "datePublished": p["published"], "dateModified": p["updated"],
+                "mainEntityOfPage": page_url(p), "inLanguage": hl(p["lang"]),
+                "author": {"@type": "Organization", "name": NAME, "url": SITE},
+            }
+            write(p["path"], simple_page(p["lang"], p["path"], p["title"], p["description"], p["body_html"], alts, [article]))
+        else:
+            write(p["path"], ranking_html(p, alts))
 
     # Home pages
     home_alts = [(c, f"{SITE}/{prefix_of(c)}") for c in ACTIVE] + [("x-default", f"{SITE}/")]
@@ -467,7 +482,7 @@ def main():
             if not group_pages:
                 continue
             cards = "".join(
-                f'<li><a href="/{p["path"]}">{card_img(p)}<span class="cardtitle">{esc(p["h1"])}</span><span class="meta">{len(p["apps"])} {p.get("count_word", "apps")} · {T[lang]["updated"]} {human_date(p["updated"], lang)}</span></a></li>'
+                f'<li><a href="/{p["path"]}">{card_img(p)}<span class="cardtitle">{esc(p["h1"])}</span><span class="meta">{home_card_type(p)} · {T[lang]["updated"]} {human_date(p["updated"], lang)}</span></a></li>'
                 for p in group_pages
             )
             sections += f'<h2 id="{sec_id}">{esc(LANGS[lang]["sections"][sec_id])} <span class="meta">({len(group_pages)})</span></h2><ul class="cards">{cards}</ul>'
