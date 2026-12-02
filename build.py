@@ -409,10 +409,11 @@ def add_banner(html, site):
 
 
 def finalize(text, path, banner):
+    from dora_article_links import add_dora_links
     text = unify_ct(text, "reviewland")
     if banner and path.endswith(("/", ".html")):
         text = add_banner(text, "reviewland")
-    return text
+    return add_dora_links(text, "reviewland", path)
 
 
 def write(path, text):
