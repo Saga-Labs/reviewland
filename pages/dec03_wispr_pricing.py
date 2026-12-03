@@ -2,7 +2,7 @@
 Checked 2026-12-03: Apple lookup (US) for name, version, rating and ratings count of every app named; US App Store pages for the in-app purchase prices (Wispr Flow, Superwhisper,
 Speakboard, Spokenly, Aqua Voice, Willow, Typeless); wisprflow.ai/pricing and the Wispr help article "Flow plans and what's included" for plans, free limits, trials, billing and cancelling;
 superwhisper.com/docs/billing/plans.md, spokenly.app/pricing and tryvoiceink.com for their own plans.
-Checked 2026-12-01 and not rechecked on 3 Dec: Apple's dictation support page, Aqua Voice's free allowance (2,000 words and 3 meetings, once), VoiceInk's iPhone app being in beta.
+Checked 2026-12-01 and not rechecked on 3 Dec: VoiceInk's iPhone app being in beta.
 Left out: Willow and Typeless ($143.99 a year on the App Store, the same as Wispr Flow), MacWhisper (USD price not verified), Handy (no phone app). No quality or accuracy test.
 Speakboard: ours (seller Saga Ltd.); only claims from the fact sheet; nothing about offline use, ratings or being the cheapest."""
 
@@ -30,7 +30,7 @@ APPS = [
         "Unlimited on-device dictation", "On the device free; cloud on Pro",
         "free unlimited on-device dictation on iPhone, Mac, Windows, Linux and Android.",
         ["On-device models are free with no word cap, says its pricing page. Local+ is $39 once.", "Pro adds cloud models and AI cleanup: $12 a month billed yearly on its site, $143.99 a year on the App Store."],
-        "cloud and AI cleanup need Pro, which costs about the same as Wispr Flow. Only 85 ratings."),
+        "cloud models and AI cleanup need Pro, which costs about the same as Wispr Flow, or Local+ with your own API keys."),
     app("Superwhisper", 6471464415, "superwhisper", "SuperUltra, Inc.", (4.37962, 864), "3.7", "$0 (Pro $84.99)",
         "Unlimited local Whisper, up to 2 modes, no AI", "Device, or cloud on Pro",
         "free on-device dictation, with a lifetime option if you later want more.",
@@ -40,7 +40,7 @@ APPS = [
         "7-day trial", "On the device, or cloud with your own keys",
         "a one-time payment, if you dictate on a Mac.",
         ["One time: $25 for 1 Mac, $39 for 2, $49 for 3, with a 7-day trial. Open source (GPLv3). Needs macOS 15 or later."],
-        "Mac first: its iPhone app was in beta on 1 December, and it has 42 ratings so far."),
+        "Mac first: its iPhone app was in beta on 1 December."),
     app("Speech to Text: Speakboard", 6834709098, "speakboard", "Saga Ltd.", None, "1.0", "$29.99",
         "1,500 words a week on iPhone, 3,000 on Mac", "On the iPhone or Mac itself",
         "plain dictation on iPhone and Mac for $29.99 a year, turned into text on the device.",
@@ -48,10 +48,10 @@ APPS = [
          "The audio is not sent to a server (the app does contact servers for sign-in, purchases and the one-time model download). More than 25 languages. Nothing under \"Data Used to Track You\" on its privacy label."],
         "no AI rewriting, writing styles or snippets (the Mac app removes \"um\" and \"uh\"), and far fewer languages than Wispr Flow. The keyboard needs Full Access, and the first dictation of each session opens the Speakboard app to switch the microphone on. iPhone and Mac only. No ratings yet."),
     app("Aqua Voice: AI Dictation", 6759074969, "aqua-voice", "Aqua Voice, Inc.", (4.42017, 119), "1.1.18", "$119 (App Store)",
-        "2,000 words and 3 meetings, once", "Cloud",
+        "2,000 words and your first 3 meetings", "Cloud",
         "cloud dictation for less than Wispr Flow.",
-        ["Pro is $12.99 a month or $119 a year on the App Store. The free allowance, checked on 1 December, is 2,000 words and 3 meetings, once."],
-        "speech goes to the cloud, the free allowance is one-off, and the listing says iOS 26 or later."),
+        ["Pro is $12.99 a month or $119 a year on the App Store. Its pricing page lists 2,000 free words and your first 3 meetings."],
+        "speech goes to the cloud, and the listing says iOS 26 or later."),
 ]
 
 PLANS = """<h2 id="plans">Wispr Flow plans and prices</h2>
@@ -101,7 +101,7 @@ PAGES = [{
     ],
     "context_html": PLANS,
     "columns": ["App", "Cost per year (US)", "Free option", "Speech to text runs", "Version", "Rating (US)"],
-    "table_note": "Checked on 3 December 2026 with Apple's US lookup data and the US App Store listings, plus each vendor's own plans page. Wispr Flow itself: version 2.0.6, 4.8 from 20,933 ratings.",
+    "table_note": "Checked on 3 December 2026 with Apple's US lookup data and the US App Store listings, plus each vendor's own plans page. Wispr Flow itself, per its App Store page: version 2.0.7, 4.8 from 20,964 ratings.",
     "apps": APPS,
     "who": [
         "<strong>Pay nothing:</strong> Apple Dictation, Spokenly or Superwhisper's free plan.",
@@ -113,7 +113,7 @@ PAGES = [{
     ],
     "method": [
         "On 3 December 2026 we read Apple's US lookup data and App Store listings, Wispr's pricing page and plans article, and the plans pages of Superwhisper, Spokenly and VoiceInk. We tested no app, so we claim nothing about accuracy or speed.",
-        "Apple's support page, Aqua Voice's free allowance and VoiceInk's iPhone beta status date from 1 December. Left out: Willow and Typeless (the same $143.99 a year), MacWhisper (US price not verified), Handy (no phone app).",
+        "VoiceInk's iPhone beta status dates from 1 December. Left out: Willow and Typeless (the same $143.99 a year), MacWhisper (US price not verified), Handy (no phone app).",
     ],
     "faq": [
         ("How much is Wispr Flow?", "Pro is $15 a month or $144 a year on Wispr's website, and $15.00, $143.99 or $4.49 a week on the US App Store (3 December 2026)."),
