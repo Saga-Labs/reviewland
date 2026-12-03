@@ -28,7 +28,7 @@ PT = "118348020"  # App Store provider token for campaign links
 
 PAGE_MODULES = ["hide_photos", "simple_todo", "ai_chat", "crypto_widgets",
                 "calm_alternatives", "todoist_alternatives", "coinstats_alternatives", "photo_vault_alternatives",
-                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "photo_vault_restore_check", "dec01_app_checks", "dec03_animate_photos", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
+                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "photo_vault_restore_check", "dec01_app_checks", "dec03_animate_photos", "dec03_wispr_pricing", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
 
 from langs import LANGS  # one table of languages: prefix, html lang, dir, date format, UI strings
 
@@ -50,7 +50,7 @@ def about_path(lang):
 HOME_SECTIONS = [(sec, sec) for sec in ("photos", "ai", "study", "ai-video", "sleep", "tasks", "crypto", "car")]
 HOME_GROUPS = {
     "photos": {"hide-photos", "photo-vault-alternatives", "vault-no-data", "calculator-vault-alternatives", "vault-backup", "hide-it-pro-alternatives", "photo-vault-restore-check", "locked-photo-album-vault-search"},
-    "ai": {"ai-chat", "local-models", "chatgpt-apps", "chatgpt-video", "deepseek-alternatives", "poe-alternatives", "pocketpal-alternatives", "pdf-offline", "scanned-pdf-offline-iphone"},
+    "ai": {"ai-chat", "local-models", "chatgpt-apps", "chatgpt-video", "deepseek-alternatives", "poe-alternatives", "pocketpal-alternatives", "pdf-offline", "scanned-pdf-offline-iphone", "wispr-flow-pricing"},
     "ai-video": {"make-video", "free-video", "capcut-alt", "reels-apps", "photo-talk-family", "sora-alt", "text-video", "video-models", "text-video-list", "video-sound", "video-ipad", "trend-video", "image-to-video", "animate-photos", "grok-imagine-alternatives", "videogpt-alternatives", "higgsfield-alternatives", "pollo-alternatives", "ai-product-video-keep-logo"},
     "sleep": {"calm-alternatives", "free-sleep-sounds", "binaural-beats"},
     "tasks": {"simple-todo", "todoist-alternatives"},
@@ -70,7 +70,7 @@ def store_link(app_id, ct):
 
 
 OUR_IDS = {"1667947372", "6754878073", "1143691286", "6754180384",
-           "1553693943", "1462269642", "1662608035", "1532670722", "6833951195", "6833978906"}
+           "1553693943", "1462269642", "1662608035", "1532670722", "6833951195", "6833978906", "6834709098"}
 
 
 PLAY = {"6754180384": "com.sagalabs.aivideo", "1532670722": "com.sagalabs.photovault", "6833978906": "com.sagalabs.biblevideo"}  # Android (24 nov 2026)
@@ -377,7 +377,7 @@ def card_img(p):
 # articulo (<5 descargas/dia); la atribucion por pagina sale del evento store_click de umami.js.
 CT_SLUG = {"6754180384": "dora", "1532670722": "photovault", "6754878073": "pinku", "6833951195": "carscreen",
            "1662608035": "askai", "1667947372": "brainy", "1462269642": "drop", "1143691286": "crypton",
-           "1553693943": "3tasks"}
+           "1553693943": "3tasks", "6834709098": "speakboard"}
 _CT_URL = re.compile(r'https://apps\.apple\.com/[^"\'\s<>()]*?/id(\d+)[^"\'\s<>()]*')
 
 
