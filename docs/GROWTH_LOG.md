@@ -58,3 +58,4 @@ nuestra también van en el diario de esa app.
 | 2 nov 2026 | Web | **[fuera]** Nueva /seedance-2-mini-vs-veo-3-1-vs-kling/ (0744268, 18:16 JST); el mismo día se quitó que Dora tenga Veo (9eebf27). | Campaña rl-seedance-veo-kling. | 2 nov 2026 |
 | 2 nov 2026 | Web | **[fuera]** Nueva /chatgpt-video-generator-plugins/ (ae7bb70, 13:57 JST). | Campaña rl-chatgpt-video. | 2 nov 2026 |
 | 2 nov 2026 | Web | **[fuera]** Los artículos ya no dicen qué app es nuestra; queda en el pie, About y llms.txt (6a6558c). | Visitas de las páginas protegidas. | 2 nov 2026 |
+| 3 dic 2026 | Web | **[fuera]** Nueva /best-apps-to-animate-photos-iphone/ (22da7ed). | Campaña rl-animate-photos. | 3 dic 2026 |
