@@ -4,7 +4,7 @@ Speakboard, Spokenly, Aqua Voice, Willow, Typeless); wisprflow.ai/pricing and th
 superwhisper.com/docs/billing/plans.md, spokenly.app/pricing and tryvoiceink.com for their own plans.
 Checked 2026-12-01 and not rechecked on 3 Dec: VoiceInk's iPhone app being in beta.
 Left out: Willow and Typeless ($143.99 a year on the App Store, the same as Wispr Flow), MacWhisper (USD price not verified), Handy (no phone app). No quality or accuracy test.
-Speakboard: ours (seller Saga Ltd.); only claims from the fact sheet; nothing about offline use, ratings or being the cheapest."""
+Speakboard: ours (seller Saga Ltd.); only claims from the fact sheet; offline use only on iPhone and attributed to the maker's 4 Dec 2026 test (not tested on Mac); nothing about ratings or being the cheapest."""
 
 DAY = "2026-12-03"
 
@@ -45,7 +45,8 @@ APPS = [
         "1,500 words a week on iPhone, 3,000 on Mac", "On the iPhone or Mac itself",
         "plain dictation on iPhone and Mac for $29.99 a year, turned into text on the device.",
         ["Pro is $5.99 a month or $29.99 a year, unlimited words, with a 3-day trial on the yearly plan only.",
-         "The audio is not sent to a server (the app does contact servers for sign-in, purchases and the one-time model download). More than 25 languages. Nothing under \"Data Used to Track You\" on its privacy label."],
+         "The audio is not sent to a server (the app does contact servers for sign-in, purchases and the one-time model download). More than 25 languages. Nothing under \"Data Used to Track You\" on its privacy label.",
+         "On iPhone, after the one-time download of the speech model, Speakboard dictates without internet, in airplane mode too. Saga Labs, which makes Speakboard, tested it on an iPhone on December 4, 2026 (App Store version 1.0)."],
         "no AI rewriting, writing styles or snippets (the Mac app removes \"um\" and \"uh\"), and far fewer languages than Wispr Flow. The keyboard needs Full Access, and the first dictation of each session opens the Speakboard app to switch the microphone on. iPhone and Mac only. No ratings yet."),
     app("Aqua Voice: AI Dictation", 6759074969, "aqua-voice", "Aqua Voice, Inc.", (4.42017, 119), "1.1.18", "$119 (App Store)",
         "2,000 words and your first 3 meetings", "Cloud",
@@ -81,7 +82,7 @@ PLANS = """<h2 id="plans">Wispr Flow plans and prices</h2>
 <h2 id="worth-it">Is Wispr Flow worth it?</h2>
 <p><strong>It is worth paying for if</strong> you need Windows or Android, since Wispr runs on Mac, Windows, iPhone and Android. It also fits if you want AI editing (it removes filler words, formats text, and offers writing styles, a personal dictionary and snippets), more than 100 languages, or team controls: Wispr says it is SOC 2 Type 2 and supports HIPAA.</p>
 <p><strong>You can pay less if</strong> you only dictate on iPhone and Mac and want plain text. Light users under 2,000 words a week on a Mac may never leave the free plan.</p>
-<p>One difference to weigh: Wispr says transcription always happens in the cloud. To be fair, it has zero data retention agreements with its AI providers and lets you opt out of model training.</p>
+<p>One difference to weigh: Wispr says transcription always happens in the cloud. To be fair, it has zero data retention agreements with its AI providers and lets you opt out of model training. Wispr's help pages also say an internet connection is required. On iPhone, after the one-time download of the speech model, Speakboard, by contrast, dictates without internet, in airplane mode too. Saga Labs, which makes Speakboard, tested it on an iPhone on December 4, 2026 (App Store version 1.0).</p>
 <h2 id="cheaper">Cheaper ways to dictate, ranked by yearly cost</h2>
 <p>Ranked by the least you can pay for a year in the US, free options first.</p>
 """
