@@ -34,8 +34,8 @@ EN = {
     "description": "Seven iPhone apps for your car's dashboard screen compared: CarPlay widgets, parked video, M3U playlists and price. Checked on the App Store on 14 November 2026.",
     "llms": "Compares seven iPhone apps for the car's CarPlay screen (CarDash, APTV, CarTV, CarPlay Screen Mirroring, CarScreen, myCar, Car Connect) by video while parked, widgets, M3U playlists, price and rating. States that car video only works while parked and only in cars whose maker supports it.",
     "answer": [
+        "Park the car and connect your iPhone. In our CarScreen app, open Check my car, select the car as the AirPlay output and play the five-second clip. If you see the countdown on the car screen, video works with that setup. <a href=\"https://apps.apple.com/app/apple-store/id6833951195?pt=118348020&amp;ct=reviewland-carscreen&amp;mt=8\">Test your car screen for free</a>",
         "If you want widgets and video on your car's screen, CarDash, APTV and CarTV are the listings built around video and your own M3U playlists, and myCar and Car Connect are the ones built around photos and widgets without video. We checked seven apps on the App Store on Nov 14, 2026.",
-        "Video on a car screen only plays while the car is parked and only in cars whose maker supports it, so a paid app can do nothing in your car. Check that first: one of the seven (CarScreen) plays a free 5-second test clip before you pay, and most of the others say in their descriptions that video is for when you are parked.",
     ],
     "columns": ["App", "Price (US)", "Video on the car screen", "Widgets or dashboard", "Own M3U playlists", "Rating (US)"],
     "table_note": "Price, in-app purchases and rating are from the US App Store as of Nov 14, 2026; all seven are free to download. The other columns are what each app's own App Store description says; \"Not mentioned\" means the description does not say. CarScreen is new (on sale 13 Nov 2026), so it has no rating yet.",
