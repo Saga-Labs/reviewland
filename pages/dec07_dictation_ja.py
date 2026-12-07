@@ -27,7 +27,7 @@ PAGES = [
 <p>空の文書に、次の三文を一段落ずつ吹き込んでください。</p><blockquote><p>リハーサル用に椅子を12脚用意してください。</p><p>通訳の方の分を、あと2脚確保してください。</p><p>正午までに、佐藤さんに合計を伝えてください。</p></blockquote>
 <p>最初の「12脚」を「20脚」に直し、文頭に「会場準備」という見出しを追加します。最後に「佐藤さん」を選び、どの部署の方かコメントで質問してください。相手が元の文書上でその質問に返信できれば、音声入力から共同編集まで一通り試せています。</p>
 <h2>別のキーボードを試すなら</h2>
-<p>iPhoneでDocs、Word、メールを行き来する方は、普段使うそれぞれの入力欄で同じ文を試しましょう。Reviewlandの運営元Saga Labsも端末内で音声認識するキーボードを提供しています。事前にモデルをダウンロードし、誤変換の修正とコメントまで含めた所要時間を比べてください。<a href="https://apps.apple.com/jp/app/id6834709098?pt=118348020&amp;ct=reviewland-speakboard&amp;mt=8">App Storeで見る</a></p>"""),
+<p>iPhoneでDocs、Word、メールを行き来する方は、普段使うそれぞれの入力欄で同じ文を試しましょう。Reviewlandの運営元Saga Labsも端末内で音声認識するキーボードを提供しています。事前にモデルをダウンロードし、誤変換の修正とコメントまで含めた所要時間を比べてください。<a href="https://apps.apple.com/jp/app/id6834709098?pt=118348020&amp;ct=reviewland-speakboard&amp;mt=8">App Storeで見る</a> · <a href="https://aisagalab.com/speakboard/ja/demo/?utm_source=reviewland">iPhoneの音声入力を10秒の動画で見る</a></p>"""),
     japanese(alternatives[0], "Wispr Flowの代替アプリ3選｜iPhoneとMacでサブスクなしの音声入力",
              "Appleの標準音声入力、Spokenlyの無料ローカルモデル、Superwhisperの買い切りプランを比較。人名と言い直しを含む例文で、自分に合う選択肢を試せます。", "購入ガイド",
              """<div class="answer"><p>短い返信ならAppleの標準音声入力、無料でローカルモデルを使いたいならSpokenly、文章の整形ルールを作って長く使いたいならSuperwhisperの買い切りプランが候補です。今の利用量がWispr Flowの無料枠に収まる方は、設定を変えずに使い続ける方法もあります。</p></div>
