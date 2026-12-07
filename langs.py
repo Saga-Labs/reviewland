@@ -170,7 +170,7 @@ LANGS["ja"] = dict(
     },
     sections={"photos": "写真を隠す・写真ロッカー", "ai": "AIチャットとAIモデル", "study": "宿題のサポート",
               "ai-video": "AI動画", "photo-editing": "AI写真編集", "sleep": "睡眠・リラックス・ホワイトノイズ",
-              "tasks": "ToDoリスト", "habits": "習慣トラッカー", "crypto": "仮想通貨の価格とポートフォリオ管理", "car": "カーナビ画面とCarPlayのアプリ", "companions": "プライベートAIコンパニオン", "tcg": "トレーディングカードのスキャナー"},
+              "tasks": "ToDoリスト", "habits": "習慣トラッカー", "crypto": "仮想通貨の価格とポートフォリオ管理", "car": "カーナビ画面とCarPlayのアプリ", "companions": "プライベートAIコンパニオン", "tcg": "トレーディングカード"},
     about_html=_about("Reviewlandについてと、アプリの調べ方",
                       "Reviewlandは、自分たちでもiPhoneアプリを作っている小さなチームが運営しています。",
                       "自社アプリは選択肢のひとつ",
