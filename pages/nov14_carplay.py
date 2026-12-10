@@ -1,4 +1,4 @@
-"""Best CarPlay widget and video apps for iPhone. EN. Our app: CarScreen (id6833951195), on sale 13 Nov 2026.
+"""Best CarPlay widget and video apps for iPhone. EN. Our app: Car TV Player (id6833951195, formerly CarScreen), on sale 13 Nov 2026.
 
 Checked 2026-11-14 (JST): iTunes lookup for the six competitors and the US App Store web page for all seven.
 CarScreen: the iTunes lookup still returned 0 results (indexing delay), so name, price and in-app purchases come

@@ -1,17 +1,17 @@
 """Wispr Flow pricing in 2026: a pricing guide plus a ranking of cheaper ways to dictate, by yearly cost. EN.
 Checked 2026-12-03: Apple lookup (US) for name, version, rating and ratings count of every app named; US App Store pages for the in-app purchase prices (Wispr Flow, Superwhisper,
-Speakboard, Spokenly, Aqua Voice, Willow, Typeless); wisprflow.ai/pricing and the Wispr help article "Flow plans and what's included" for plans, free limits, trials, billing and cancelling;
+Voice to Text, Spokenly, Aqua Voice, Willow, Typeless); wisprflow.ai/pricing and the Wispr help article "Flow plans and what's included" for plans, free limits, trials, billing and cancelling;
 superwhisper.com/docs/billing/plans.md, spokenly.app/pricing and tryvoiceink.com for their own plans.
 Checked 2026-12-01 and not rechecked on 3 Dec: VoiceInk's iPhone app being in beta.
 Left out: Willow and Typeless ($143.99 a year on the App Store, the same as Wispr Flow), MacWhisper (USD price not verified), Handy (no phone app). No quality or accuracy test.
-Speakboard: ours (seller Saga Ltd.); only claims from the fact sheet; offline use only on iPhone and attributed to the maker's 4 Dec 2026 test (not tested on Mac); nothing about ratings or being the cheapest."""
+Voice to Text: ours (seller Saga Ltd.); only claims from the fact sheet; offline use only on iPhone and attributed to the maker's 4 Dec 2026 test (not tested on Mac); nothing about ratings or being the cheapest."""
 
 DAY = "2026-12-03"
 
 
 def app(name, i, anchor, dev, rating, ver, price, free, runs, best, facts, limits, url=None):
     shown = "New" if not rating or rating[1] == 0 else f"{rating[0]:.1f} ({rating[1]:,})"
-    a = {"ours": name.endswith("Speakboard"), "name": name, "id": i, "anchor": anchor, "developer": dev, "best_for": best, "facts": facts, "limits": limits,
+    a = {"ours": name.startswith("Voice to Text"), "name": name, "id": i, "anchor": anchor, "developer": dev, "best_for": best, "facts": facts, "limits": limits,
          "row": [price, free, runs, ver, shown]}
     if rating and rating[1] > 0:
         a["rating"] = rating
@@ -41,13 +41,13 @@ APPS = [
         "a one-time payment, if you dictate on a Mac.",
         ["One time: $25 for 1 Mac, $39 for 2, $49 for 3, with a 7-day trial. Open source (GPLv3). Needs macOS 15 or later."],
         "Mac first: its iPhone app was in beta on 1 December."),
-    app("Speech to Text: Speakboard", 6834709098, "speakboard", "Saga Ltd.", None, "1.0", "$29.99",
+    app("Voice to Text Keyboard & Notes", 6834709098, "speakboard", "Saga Ltd.", None, "1.0", "$29.99",
         "1,500 words a week on iPhone, 3,000 on Mac", "On the iPhone or Mac itself",
         "plain dictation on iPhone and Mac for $29.99 a year, turned into text on the device.",
         ["Pro is $5.99 a month or $29.99 a year, unlimited words, with a 3-day trial on the yearly plan only.",
          "The audio is not sent to a server (the app does contact servers for sign-in, purchases and the one-time model download). More than 25 languages. Nothing under \"Data Used to Track You\" on its privacy label.",
-         "On iPhone, after the one-time download of the speech model, Speakboard dictates without internet, in airplane mode too. Saga Labs, which makes Speakboard, tested it on an iPhone on December 4, 2026 (App Store version 1.0)."],
-        "no AI rewriting, writing styles or snippets (the Mac app removes \"um\" and \"uh\"), and far fewer languages than Wispr Flow. The keyboard needs Full Access, and the first dictation of each session opens the Speakboard app to switch the microphone on. iPhone and Mac only. No ratings yet."),
+         "On iPhone, after the one-time download of the speech model, Voice to Text dictates without internet, in airplane mode too. Saga Labs, which makes Voice to Text, tested it on an iPhone on December 4, 2026 (App Store version 1.0)."],
+        "no AI rewriting, writing styles or snippets (the Mac app removes \"um\" and \"uh\"), and far fewer languages than Wispr Flow. The keyboard needs Full Access, and the first dictation of each session opens the Voice to Text app to switch the microphone on. iPhone and Mac only. No ratings yet."),
     app("Aqua Voice: AI Dictation", 6759074969, "aqua-voice", "Aqua Voice, Inc.", (4.42017, 119), "1.1.18", "$119 (App Store)",
         "2,000 words and your first 3 meetings", "Cloud",
         "cloud dictation for less than Wispr Flow.",
@@ -82,7 +82,7 @@ PLANS = """<h2 id="plans">Wispr Flow plans and prices</h2>
 <h2 id="worth-it">Is Wispr Flow worth it?</h2>
 <p><strong>It is worth paying for if</strong> you need Windows or Android, since Wispr runs on Mac, Windows, iPhone and Android. It also fits if you want AI editing (it removes filler words, formats text, and offers writing styles, a personal dictionary and snippets), more than 100 languages, or team controls: Wispr says it is SOC 2 Type 2 and supports HIPAA.</p>
 <p><strong>You can pay less if</strong> you only dictate on iPhone and Mac and want plain text. Light users under 2,000 words a week on a Mac may never leave the free plan.</p>
-<p>One difference to weigh: Wispr says transcription always happens in the cloud. To be fair, it has zero data retention agreements with its AI providers and lets you opt out of model training. Wispr's help pages also say an internet connection is required. On iPhone, after the one-time download of the speech model, Speakboard, by contrast, dictates without internet, in airplane mode too. Saga Labs, which makes Speakboard, tested it on an iPhone on December 4, 2026 (App Store version 1.0).</p>
+<p>One difference to weigh: Wispr says transcription always happens in the cloud. To be fair, it has zero data retention agreements with its AI providers and lets you opt out of model training. Wispr's help pages also say an internet connection is required. On iPhone, after the one-time download of the speech model, Voice to Text, by contrast, dictates without internet, in airplane mode too. Saga Labs, which makes Voice to Text, tested it on an iPhone on December 4, 2026 (App Store version 1.0).</p>
 <h2 id="cheaper">Cheaper ways to dictate, ranked by yearly cost</h2>
 <p>Ranked by the least you can pay for a year in the US, free options first.</p>
 """
@@ -94,7 +94,7 @@ PAGES = [{
     "title": "Wispr Flow Pricing in 2026: Plans, Limits and Whether It Is Worth It",
     "h1": "Wispr Flow pricing in 2026: plans, limits and whether it is worth it",
     "description": "Wispr Flow costs $15 a month or $144 a year. Plans, the free plan's weekly word limit, student discount, lifetime, how to cancel, and six cheaper ways to dictate, checked 3 December 2026.",
-    "llms": "Wispr Flow pricing on 3 December 2026: Free, Pro $15 a month or $144 a year, Student, Teams, Enterprise; free plan limits; trial; no lifetime plan; how to cancel. Six cheaper dictation options by yearly cost: Apple Dictation, Spokenly, Superwhisper, VoiceInk, Speakboard, Aqua Voice. No quality test.",
+    "llms": "Wispr Flow pricing on 3 December 2026: Free, Pro $15 a month or $144 a year, Student, Teams, Enterprise; free plan limits; trial; no lifetime plan; how to cancel. Six cheaper dictation options by yearly cost: Apple Dictation, Spokenly, Superwhisper, VoiceInk, Voice to Text, Aqua Voice. No quality test.",
     "link_label": "Source page", "hide_from_related": True,
     "answer": [
         "Wispr Flow Pro costs $15 a month or $144 a year on Wispr's website, and $15.00 a month or $143.99 a year on the US App Store, which also sells a $4.49 weekly plan. The free plan gives 2,000 words a week at full speed on Mac and Windows, then slows down until a hard stop at 5,000. On iPhone and Android the weekly limit has no published number.",
@@ -106,7 +106,7 @@ PAGES = [{
     "apps": APPS,
     "who": [
         "<strong>Pay nothing:</strong> Apple Dictation, Spokenly or Superwhisper's free plan.",
-        "<strong>Plain dictation on iPhone and Mac for about $30 a year:</strong> Speakboard, within the limits above.",
+        "<strong>Plain dictation on iPhone and Mac for about $30 a year:</strong> Voice to Text, within the limits above.",
         "<strong>Windows, Android, AI editing, many languages, compliance:</strong> Wispr Flow.",
     ],
     "cases": [
@@ -131,7 +131,7 @@ PAGES = [{
         ("Superwhisper: Plans and pricing", "https://superwhisper.com/docs/billing/plans.md"),
         ("Spokenly: pricing", "https://spokenly.app/pricing"),
         ("VoiceInk", "https://tryvoiceink.com"),
-        ("Speakboard (App Store)", "https://apps.apple.com/us/app/id6834709098"),
+        ("Voice to Text Keyboard & Notes (App Store)", "https://apps.apple.com/us/app/id6834709098"),
         ("Aqua Voice (App Store)", "https://apps.apple.com/us/app/id6759074969"),
         ("Dictate text on iPhone (Apple Support)", "https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios"),
     ],
