@@ -28,7 +28,7 @@ PT = "118348020"  # App Store provider token for campaign links
 
 PAGE_MODULES = ["pokeca_ja", "hide_photos", "simple_todo", "ai_chat", "crypto_widgets",
                 "calm_alternatives", "todoist_alternatives", "coinstats_alternatives", "photo_vault_alternatives",
-                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "dec05_rain_sounds", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "dec09_bible_widgets", "dec09_prayer_apps", "dec10_car_iptv", "dec11_watch_voice_notes", "dec09_bible_habit", "dec09_vault_face_id", "dec09_hide_videos", "photo_vault_restore_check", "dec01_app_checks", "dec03_animate_photos", "dec03_wispr_pricing", "dec07_dictation_trial", "dec07_dictation_documents", "dec07_wispr_no_subscription", "dec07_dictation_ja", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
+                "es_alternativas", "generic_1016", "local_models", "chatgpt_apps", "nov02_video", "nov02_dora5", "nov02_chatgpt_video", "nov03_video_models", "nov03_text_video", "nov03_crypto_alerts", "nov03_homework", "nov03_video_sound", "nov03_deepseek_alt", "nov03_video_ipad", "nov03_trend_video", "nov03_video_sound_es", "nov03_poe_alt", "nov03_grok_alt", "nov03_videogpt_alt", "nov03_calculator_vault_alt", "nov03_pocketpal_alt", "nov03_crypto_no_connect", "nov04_higgsfield_alt", "nov04_vault_backup", "nov04_pdf_offline", "nov04_pollo_alt", "nov04_hide_it_pro_alt", "nov04_binaural", "dec05_rain_sounds", "nov08_wlfi_trump", "nov14_carplay", "nov23_image_to_video", "nov17_bible_videos_ranking", "nov25_offline_bible", "dec09_bible_widgets", "dec09_prayer_apps", "dec10_car_iptv", "dec12_cast_to_car", "dec11_watch_voice_notes", "dec09_bible_habit", "dec09_vault_face_id", "dec09_hide_videos", "photo_vault_restore_check", "dec01_app_checks", "dec03_animate_photos", "dec03_wispr_pricing", "dec07_dictation_trial", "dec07_dictation_documents", "dec07_wispr_no_subscription", "dec07_dictation_ja", "tr_ru", "tr_de", "tr_ja", "tr_ptbr", "tr_fr", "tr_ar", "tr_carplay", "tr_bible"]
 
 from langs import LANGS  # one table of languages: prefix, html lang, dir, date format, UI strings
 
@@ -57,7 +57,7 @@ HOME_GROUPS = {
     "tasks": {"simple-todo", "todoist-alternatives"},
     "study": {"homework-helpers", "bible-video", "bible-offline", "bible-widgets", "prayer-apps", "bible-habit"},
     "crypto": {"crypto-widgets", "coinstats-alternatives", "free-crypto-trackers", "crypto-alerts", "crypto-no-connect", "wlfi-trump-trackers"},
-    "car": {"carplay-apps", "car-iptv-m3u"},
+    "car": {"carplay-apps", "car-iptv-m3u", "cast-to-car"},
 }
 
 
