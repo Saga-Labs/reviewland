@@ -442,7 +442,18 @@ def home_card_type(p):
     return f'{len(p["apps"])} {esc(p.get("count_word", "apps"))}'
 
 
+def check_public_repo():
+    """This repository is public: internal logs and notes must never be stored here."""
+    names = {"growth_log.md", "pendiente.md", "traspaso.md", "experimentos.md"}
+    found = [str(f.relative_to(ROOT)) for f in ROOT.rglob("*") if f.name.lower() in names and ".git" not in f.parts]
+    if (ROOT / "docs").exists():
+        found.append("docs/")
+    if found:
+        raise SystemExit("Internal files in a public repository, move them to the private one: " + ", ".join(sorted(found)))
+
+
 def main():
+    check_public_repo()
     pages = []
     for mod in PAGE_MODULES:
         pages += importlib.import_module(f"pages.{mod}").PAGES
